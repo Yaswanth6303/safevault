@@ -1,0 +1,28 @@
+{
+  "build": {
+    "beforeBuildCommand": "",
+    "beforeDevCommand": "",
+    "frontendDist": "../public"
+  },
+  "productName": "safe-reader",
+  "version": "0.1.0",
+  "identifier": "com.safevault.safereader",
+  "app": {
+    "windows": [
+      {
+        "title": "Library Secure Book Viewer",
+        "width": 1024,
+        "height": 768,
+        "fullscreen": false,
+        "maximized": true,
+        "resizable": false
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "icon": []
+  }
+}
